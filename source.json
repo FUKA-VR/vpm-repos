@@ -1,0 +1,21 @@
+{
+  "name": "FUKA VPM Repository",
+  "id": "com.fuka.vpm",
+  "url": "https://fuka-vr.github.io/vpm-repos/index.json",
+  "author": {
+    "email": "fukaobserve@gmail.com",
+    "name": "FUKA",
+    "url": "https://github.com/FUKA-VR"
+  },
+  "description": "VPM repository for FUKA Shader Core packages.",
+  "infoLink": {
+    "url": "https://github.com/FUKA-VR/vpm-repos",
+    "text": "View on GitHub"
+  },
+  "githubRepos": [
+    "FUKA-VR/ShaderCore-SimpleToon",
+    "FUKA-VR/ShaderCore-Modules",
+    "FUKA-VR/ShaderCore-Utility"
+  ],
+  "packages": []
+}
